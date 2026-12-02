@@ -154,6 +154,9 @@ export const SearchModal: React.FC<ModalProps> = ({ isOpen, onClose }) => {
     { title: "Capabilities", section: "What We Build", href: "#build", desc: "Digital products, systems, ecosystems and design" },
     { title: "Interactive Playground", section: "Lab", href: "#playground", desc: "2D physics simulation & theme controllers" },
     { title: "Our Work", section: "Collaborations", href: "#work", desc: "Trusted by forward-thinking teams & enterprises" },
+    { title: "Insights", section: "Blog", href: "/blog", desc: "Guides on AI agents, workflow automation and business systems" },
+    { title: "WhatsApp AI Agent", section: "Blog", href: "/blog/whatsapp-ai-agent-for-business", desc: "From first inquiry to a CRM-ready lead" },
+    { title: "Agentic AI vs RPA", section: "Blog", href: "/blog/agentic-ai-vs-rpa", desc: "Which automation actually fits your workflows" },
     { title: "X (Twitter)", section: "Social", href: "https://x.com/prophecai", desc: "@prophecai on X" },
     { title: "Instagram", section: "Social", href: "https://www.instagram.com/prophec.ai/", desc: "@prophec.ai on Instagram" },
   ];

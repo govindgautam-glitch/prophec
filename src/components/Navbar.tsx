@@ -97,6 +97,13 @@ export const Navbar: React.FC = () => {
             >
               Our Work
             </Link>
+            <Link
+              href="/blog"
+              className={`py-1 transition-colors ${isLight ? "hover:text-[#091c09]" : "hover:text-white"
+                }`}
+            >
+              Insights
+            </Link>
           </div>
 
           {/* Right: Actions & Pill Button */}
@@ -191,6 +198,13 @@ export const Navbar: React.FC = () => {
               >
                 Our Work
               </a>
+              <Link
+                href="/blog"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="py-2 px-2 rounded-lg opacity-80 hover:opacity-100 hover:bg-current/5 transition-all"
+              >
+                Insights
+              </Link>
             </div>
 
             <div className="pt-3 border-t border-current/10">
