@@ -33,4 +33,4 @@ npm run lint
 ## Structure
 - `src/app`: Page routing, layouts, and global styles
 - `src/components`: Hero, Navbar, AboutStatement, ProjectCarousel, WhatWeBuildSection, ArgusSection, InteractiveShapeScene, Footer, and ActionModals
-- `src/data`: Deck-derived content and data models (`deckContent.ts`)
+- `src/data`: Deck-derived content, blog posts, and data models (`deckContent.ts`, `blogPosts.ts`)
