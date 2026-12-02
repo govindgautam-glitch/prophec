@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { AuditModal } from "./ActionModals";
 import { AmbientBackgroundDecor } from "./AmbientBackgroundDecor";
 
@@ -14,6 +15,7 @@ const TOP_NAV_ITEMS: TopNavItem[] = [
   { label: "Technology", href: "#argus" },
   { label: "Solutions", href: "#services" },
   { label: "About Us", href: "#about" },
+  { label: "Insights", href: "/blog" },
 ];
 
 export const Footer: React.FC = () => {
@@ -38,15 +40,20 @@ export const Footer: React.FC = () => {
             aria-label="Other teams and product areas"
             className="flex flex-wrap items-center gap-6 sm:gap-8 md:gap-10 lg:gap-14"
           >
-            {TOP_NAV_ITEMS.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                className="font-urbanist text-[15px] sm:text-[16px] font-normal text-[#5f6368] hover:text-[#202124] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#202124] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F3F0EB] rounded-sm"
-              >
-                {item.label}
-              </a>
-            ))}
+            {TOP_NAV_ITEMS.map((item) => {
+              const linkClass =
+                "font-urbanist text-[15px] sm:text-[16px] font-normal text-[#5f6368] hover:text-[#202124] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#202124] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F3F0EB] rounded-sm";
+
+              return item.href.startsWith("/") ? (
+                <Link key={item.label} href={item.href} className={linkClass}>
+                  {item.label}
+                </Link>
+              ) : (
+                <a key={item.label} href={item.href} className={linkClass}>
+                  {item.label}
+                </a>
+              );
+            })}
           </nav>
         </div>
 
@@ -103,6 +110,12 @@ export const Footer: React.FC = () => {
             >
               PRODUCTS &amp; SOLUTIONS
             </a>
+            <Link
+              href="/blog"
+              className="font-urbanist font-semibold uppercase tracking-[0.07em] text-[#5f6368] hover:text-[#202124] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#202124] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F3F0EB] rounded-sm py-1 inline-block"
+            >
+              INSIGHTS
+            </Link>
             <button
               type="button"
               onClick={() => setIsContactOpen(true)}
