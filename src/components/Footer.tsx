@@ -15,7 +15,7 @@ const TOP_NAV_ITEMS: TopNavItem[] = [
   { label: "Technology", href: "#argus" },
   { label: "Solutions", href: "#services" },
   { label: "About Us", href: "#about" },
-  { label: "Insights", href: "/blog" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export const Footer: React.FC = () => {
@@ -114,7 +114,7 @@ export const Footer: React.FC = () => {
               href="/blog"
               className="font-urbanist font-semibold uppercase tracking-[0.07em] text-[#5f6368] hover:text-[#202124] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#202124] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F3F0EB] rounded-sm py-1 inline-block"
             >
-              INSIGHTS
+              BLOG
             </Link>
             <button
               type="button"
